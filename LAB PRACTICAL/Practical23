@@ -1,0 +1,47 @@
+Experiment: 23
+
+Aim: To maintain an already deployed website by updating webpage content, checking resource links, validating HTML and CSS, checking accessibility, and testing responsive behaviour on different screen sizes.
+
+Website Used
+The existing Salesforce-inspired webpage deployed through GitHub Pages was used for this practical.
+
+Deployed URL: https://pulkit04717becse26.github.io/Project/
+
+Procedure
+Step 1: Updating webpage content
+1.	Open index.html in GitHub and click Edit.
+2.	Update the heading and description.
+3.	Commit changes and refresh the website.
+
+Step 2: Checking resource links
+1.	Open the website and press Ctrl + Shift + I.
+2.	Go to the Network tab and refresh.
+3.	Check resource status codes (200 = Success, 304 = Cached, 404 = Not Found).
+
+Step 3: HTML validation
+1.	Open https://validator.w3.org/.
+2.	Paste your HTML code in Validate by Direct Input.
+3.	Click Check and correct the errors.
+Main corrections: Removed extra </link>, corrected paragraph and image tags, and replaced <marquee> with CSS animation.
+
+Step 4: CSS validation
+1.	Open https://jigsaw.w3.org/css-validator/.
+2.	Enter your sale.css URL.
+3.	Click Check and fix errors if found.
+
+Step 5: Accessibility testing
+1.	Open https://wave.webaim.org/.
+2.	Enter your website URL.
+3.	Check accessibility and contrast issues.
+ 
+Step 6: Responsive testing
+1.	Open Developer Tools using Ctrl + Shift + I.
+2.	Press Ctrl + Shift + M.
+3.	Test the website at 375px, 768px and 1366px widths.
+
+
+Result
+The website content was updated and its resources were checked. HTML validation identified errors, while CSS, accessibility and responsive testing were included for further verification.
+
+Conclusion
+Website maintenance helps keep a website updated, error-free, accessible and responsive across different devices
