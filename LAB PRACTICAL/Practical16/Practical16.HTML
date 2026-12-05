@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pseudo Selectors
+</title>
+<style>
+body{font-family:Arial;padding:25px}
+a:hover{color:red;text-decoration:underline}
+a:visited{color:purple}
+button:focus{outline:3px solid orange}
+li:first-child{color:green;font-weight:bold}
+li:last-child{color:darkred}
+.notice::before{content:"★ ";color:orange}
+.notice::after{content:" — Read carefully";color:gray}
+.card{padding:18px;background:#eef4ff;width:260px}
+.card::after{content:"";display:block;width:45px;height:4px;background:navy;margin-top:12px}
+</style>
+</head>
+<body>
+<h1>CSS Pseudo Selectors</h1>
+<a href="https://developer.mozilla.org/">Visit MDN</a>
+<p><button>Click Me</button></p>
+<ul>
+<li>HTML</li><li>CSS</li><li>JavaScript</li>
+</ul>
+<p class="notice">Practical examination tomorrow.</p>
+<div class="card"><h2>Student Card</h2>
+<p>Learning CSS selectors.</p>
+</div>
+</body>
+</html>

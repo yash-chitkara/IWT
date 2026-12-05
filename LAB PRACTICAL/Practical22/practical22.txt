@@ -1,0 +1,23 @@
+Experiment No. 22.
+
+Aim: Test a responsive college event webpage across browsers and screen sizes, identify compatibility issues, and optimize images, CSS and media resources.
+
+Theory:
+
+GitHub Pages is a free hosting service provided by GitHub that allows users to publish static websites directly from a GitHub repository. It supports HTML, CSS and JavaScript files and provides a public URL to access the deployed website.
+Procedure
+1.	Open the official GitHub website (https://github.com/).
+2.	Create a GitHub account or log in to an existing account.
+3.	Create a new public repository with a suitable name.
+4.	Upload the required website files, including HTML, CSS and JavaScript files.
+5.	Ensure that the homepage is named iwt.html.
+6.	Open the repository settings and navigate to the Pages section.
+7.	Under Build and Deployment, select "Deploy from a branch".
+8.	Select the main branch and the / (root) folder.
+9.	Click Save to enable GitHub Pages.
+10.	Wait for the deployment process to complete.
+11.	Open the generated website URL in a web browser and verify that the website is working correctly.
+Result:
+
+Successfully deployed a static website on GitHub Pages by creating a public repository, uploading the required website files and configuring the deployment settings. The website was successfully published and accessed through its public URL.
+

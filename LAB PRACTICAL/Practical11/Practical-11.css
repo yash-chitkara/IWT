@@ -1,0 +1,9 @@
+body {
+background-color: #f2f6ff;
+margin: 25px;
+}
+.external {
+color: darkred;
+font-size: 24px;
+text-decoration: underline;
+}
